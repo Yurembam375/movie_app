@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "972293647792",
+    "project_id": "bookfilim-4f308",
+    "storage_bucket": "bookfilim-4f308.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:972293647792:android:81468cc990300db9107a75",
+        "android_client_info": {
+          "package_name": "com.example.movie_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDO9zWdw6cBJi9AQWX3pByQomgGZPwkJeo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
